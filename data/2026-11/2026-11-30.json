@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-30",
+  "location": {
+    "name": "江西师范大学（瑶湖校区）",
+    "address": "江西省南昌市南昌县昌东镇紫阳大道 99 号"
+  },
+  "source": "qweather",
+  "current": {
+    "temperature": 18,
+    "feelsLike": 17,
+    "humidity": 58,
+    "precipitationProb": 0,
+    "windSpeed": 13,
+    "weatherText": "晴",
+    "weatherCode": "100"
+  },
+  "daily": {
+    "tempMax": null,
+    "tempMin": null,
+    "sunrise": null,
+    "sunset": null
+  },
+  "forecast": null,
+  "hourly": null,
+  "aqi": {
+    "aqi": 73,
+    "category": "良",
+    "primary": "PM10"
+  },
+  "indices": null,
+  "alerts": [
+    {
+      "id": "10124010320261130051000078609914",
+      "type": "大雾",
+      "level": "Moderate",
+      "title": "南昌县气象台2026年11月30日05时10分发布大雾黄色预警信号。",
+      "text": "南昌县气象台2026年11月30日05时10分发布大雾黄色预警信号：预计未来12小时内，我县部分地区可能出现能见度小于500米的雾，请注意防范。"
+    }
+  ],
+  "fetchedAt": "2026-11-30T03:42:06.306Z"
+}

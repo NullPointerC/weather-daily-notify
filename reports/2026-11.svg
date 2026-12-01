@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" viewBox="0 0 720 260" font-family="sans-serif">
+<rect width="100%" height="100%" fill="#f7f9fc"/>
+<text x="50" y="20" font-size="14" font-weight="bold" fill="#333">月度温度走势（每日最高/最低温）</text>
+<line x1="50" y1="230" x2="670" y2="230" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="234" font-size="10" fill="#999" text-anchor="end">6°</text>
+<line x1="50" y1="222" x2="670" y2="222" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="226" font-size="10" fill="#999" text-anchor="end">7°</text>
+<line x1="50" y1="214" x2="670" y2="214" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="218" font-size="10" fill="#999" text-anchor="end">8°</text>
+<line x1="50" y1="206" x2="670" y2="206" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="210" font-size="10" fill="#999" text-anchor="end">9°</text>
+<line x1="50" y1="198" x2="670" y2="198" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="202" font-size="10" fill="#999" text-anchor="end">10°</text>
+<line x1="50" y1="190" x2="670" y2="190" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="194" font-size="10" fill="#999" text-anchor="end">11°</text>
+<line x1="50" y1="182" x2="670" y2="182" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="186" font-size="10" fill="#999" text-anchor="end">12°</text>
+<line x1="50" y1="174" x2="670" y2="174" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="178" font-size="10" fill="#999" text-anchor="end">13°</text>
+<line x1="50" y1="166" x2="670" y2="166" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="170" font-size="10" fill="#999" text-anchor="end">14°</text>
+<line x1="50" y1="158" x2="670" y2="158" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="162" font-size="10" fill="#999" text-anchor="end">15°</text>
+<line x1="50" y1="150" x2="670" y2="150" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="154" font-size="10" fill="#999" text-anchor="end">16°</text>
+<line x1="50" y1="142" x2="670" y2="142" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="146" font-size="10" fill="#999" text-anchor="end">17°</text>
+<line x1="50" y1="134" x2="670" y2="134" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="138" font-size="10" fill="#999" text-anchor="end">18°</text>
+<line x1="50" y1="126" x2="670" y2="126" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="130" font-size="10" fill="#999" text-anchor="end">19°</text>
+<line x1="50" y1="117.99999999999999" x2="670" y2="117.99999999999999" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="121.99999999999999" font-size="10" fill="#999" text-anchor="end">20°</text>
+<line x1="50" y1="110" x2="670" y2="110" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="114" font-size="10" fill="#999" text-anchor="end">21°</text>
+<line x1="50" y1="102" x2="670" y2="102" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="106" font-size="10" fill="#999" text-anchor="end">22°</text>
+<line x1="50" y1="94" x2="670" y2="94" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="98" font-size="10" fill="#999" text-anchor="end">23°</text>
+<line x1="50" y1="86" x2="670" y2="86" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="90" font-size="10" fill="#999" text-anchor="end">24°</text>
+<line x1="50" y1="78" x2="670" y2="78" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="82" font-size="10" fill="#999" text-anchor="end">25°</text>
+<line x1="50" y1="70" x2="670" y2="70" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="74" font-size="10" fill="#999" text-anchor="end">26°</text>
+<line x1="50" y1="62.00000000000001" x2="670" y2="62.00000000000001" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="66" font-size="10" fill="#999" text-anchor="end">27°</text>
+<line x1="50" y1="54" x2="670" y2="54" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="58" font-size="10" fill="#999" text-anchor="end">28°</text>
+<line x1="50" y1="45.99999999999999" x2="670" y2="45.99999999999999" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="49.99999999999999" font-size="10" fill="#999" text-anchor="end">29°</text>
+<line x1="50" y1="38.00000000000001" x2="670" y2="38.00000000000001" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="42.00000000000001" font-size="10" fill="#999" text-anchor="end">30°</text>
+<line x1="50" y1="30" x2="670" y2="30" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="34" font-size="10" fill="#999" text-anchor="end">31°</text>
+<polyline points="50,32.400000000000006 71.37931034482759,102.80000000000003 92.75862068965517,129.2 114.13793103448276,124.39999999999999 135.51724137931035,101.2 156.89655172413794,111.59999999999998 178.27586206896552,133.2 199.6551724137931,133.2 221.0344827586207,167.6 242.41379310344828,169.2 263.7931034482759,139.60000000000002 285.17241379310343,148.40000000000003 306.55172413793105,125.19999999999999 327.9310344827586,103.6 349.3103448275862,106 392.0689655172414,130 413.44827586206895,145.2 434.82758620689657,150.8 456.2068965517241,151.6 498.9655172413793,126.80000000000003 520.3448275862069,150 541.7241379310344,149.2 584.4827586206897,131.6 605.8620689655172,114.80000000000001" fill="none" stroke="#e74c3c" stroke-width="2"/>
+<polyline points="50,150 71.37931034482759,159.6 92.75862068965517,145.2 114.13793103448276,146 135.51724137931035,161.20000000000002 156.89655172413794,151.6 178.27586206896552,158.79999999999998 199.6551724137931,162.79999999999998 221.0344827586207,208.4 242.41379310344828,226 263.7931034482759,214.79999999999998 285.17241379310343,171.6 306.55172413793105,171.6 327.9310344827586,158.79999999999998 349.3103448275862,153.2 392.0689655172414,166 413.44827586206895,205.2 434.82758620689657,222.79999999999998 456.2068965517241,218.79999999999998 498.9655172413793,218.79999999999998 520.3448275862069,177.2 541.7241379310344,205.2 584.4827586206897,212.4 605.8620689655172,216.39999999999998" fill="none" stroke="#3498db" stroke-width="2"/>
+<circle cx="560" cy="236" r="4" fill="#e74c3c"/><text x="570" y="240" font-size="11" fill="#555">最高温</text>
+<circle cx="630" cy="236" r="4" fill="#3498db"/><text x="640" y="240" font-size="11" fill="#555">最低温</text>
+</svg>

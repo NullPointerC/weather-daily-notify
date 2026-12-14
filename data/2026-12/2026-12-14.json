@@ -1,0 +1,424 @@
+{
+  "date": "2026-12-14",
+  "location": {
+    "name": "江西师范大学（瑶湖校区）",
+    "address": "江西省南昌市南昌县昌东镇紫阳大道 99 号"
+  },
+  "source": "openmeteo",
+  "current": {
+    "temperature": 5.4,
+    "feelsLike": 0.7,
+    "humidity": 75,
+    "precipitationProb": 2,
+    "windSpeed": 18.6,
+    "weatherText": "阴",
+    "weatherCode": "3"
+  },
+  "daily": {
+    "tempMax": 7.1,
+    "tempMin": 5,
+    "sunrise": "2026-12-14T06:59",
+    "sunset": "2026-12-14T17:20"
+  },
+  "forecast": [
+    {
+      "date": "2026-12-14",
+      "tempMax": 7.1,
+      "tempMin": 5,
+      "weatherText": "小毛毛雨",
+      "weatherCode": "51"
+    },
+    {
+      "date": "2026-12-15",
+      "tempMax": 5.2,
+      "tempMin": 3.2,
+      "weatherText": "小毛毛雨",
+      "weatherCode": "51"
+    },
+    {
+      "date": "2026-12-16",
+      "tempMax": 4.4,
+      "tempMin": 2.8,
+      "weatherText": "阵雨",
+      "weatherCode": "81"
+    }
+  ],
+  "hourly": [
+    {
+      "time": "2026-12-14T00:00",
+      "precipitationProb": 2,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-14T01:00",
+      "precipitationProb": 1,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-14T02:00",
+      "precipitationProb": 0,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-14T03:00",
+      "precipitationProb": 0,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-14T04:00",
+      "precipitationProb": 0,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-14T05:00",
+      "precipitationProb": 0,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-14T06:00",
+      "precipitationProb": 0,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-14T07:00",
+      "precipitationProb": 0,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-14T08:00",
+      "precipitationProb": 0,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-14T09:00",
+      "precipitationProb": 0,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-14T10:00",
+      "precipitationProb": 0,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-14T11:00",
+      "precipitationProb": 0,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-14T12:00",
+      "precipitationProb": 0,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-14T13:00",
+      "precipitationProb": 0,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-14T14:00",
+      "precipitationProb": 0,
+      "weatherCode": "51"
+    },
+    {
+      "time": "2026-12-14T15:00",
+      "precipitationProb": 0,
+      "weatherCode": "51"
+    },
+    {
+      "time": "2026-12-14T16:00",
+      "precipitationProb": 0,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-14T17:00",
+      "precipitationProb": 0,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-14T18:00",
+      "precipitationProb": 0,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-14T19:00",
+      "precipitationProb": 0,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-14T20:00",
+      "precipitationProb": 0,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-14T21:00",
+      "precipitationProb": 0,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-14T22:00",
+      "precipitationProb": 0,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-14T23:00",
+      "precipitationProb": 0,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-15T00:00",
+      "precipitationProb": 0,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-15T01:00",
+      "precipitationProb": 0,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-15T02:00",
+      "precipitationProb": 0,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-15T03:00",
+      "precipitationProb": 0,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-15T04:00",
+      "precipitationProb": 0,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-15T05:00",
+      "precipitationProb": 0,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-15T06:00",
+      "precipitationProb": 1,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-15T07:00",
+      "precipitationProb": 3,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-15T08:00",
+      "precipitationProb": 4,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-15T09:00",
+      "precipitationProb": 4,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-15T10:00",
+      "precipitationProb": 4,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-15T11:00",
+      "precipitationProb": 4,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-15T12:00",
+      "precipitationProb": 5,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-15T13:00",
+      "precipitationProb": 7,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-15T14:00",
+      "precipitationProb": 8,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-15T15:00",
+      "precipitationProb": 9,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-15T16:00",
+      "precipitationProb": 10,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-15T17:00",
+      "precipitationProb": 10,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-15T18:00",
+      "precipitationProb": 9,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-15T19:00",
+      "precipitationProb": 9,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-15T20:00",
+      "precipitationProb": 10,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-15T21:00",
+      "precipitationProb": 13,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-15T22:00",
+      "precipitationProb": 19,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-15T23:00",
+      "precipitationProb": 29,
+      "weatherCode": "51"
+    },
+    {
+      "time": "2026-12-16T00:00",
+      "precipitationProb": 49,
+      "weatherCode": "55"
+    },
+    {
+      "time": "2026-12-16T01:00",
+      "precipitationProb": 75,
+      "weatherCode": "53"
+    },
+    {
+      "time": "2026-12-16T02:00",
+      "precipitationProb": 94,
+      "weatherCode": "55"
+    },
+    {
+      "time": "2026-12-16T03:00",
+      "precipitationProb": 100,
+      "weatherCode": "53"
+    },
+    {
+      "time": "2026-12-16T04:00",
+      "precipitationProb": 100,
+      "weatherCode": "81"
+    },
+    {
+      "time": "2026-12-16T05:00",
+      "precipitationProb": 100,
+      "weatherCode": "53"
+    },
+    {
+      "time": "2026-12-16T06:00",
+      "precipitationProb": 100,
+      "weatherCode": "81"
+    },
+    {
+      "time": "2026-12-16T07:00",
+      "precipitationProb": 100,
+      "weatherCode": "53"
+    },
+    {
+      "time": "2026-12-16T08:00",
+      "precipitationProb": 100,
+      "weatherCode": "53"
+    },
+    {
+      "time": "2026-12-16T09:00",
+      "precipitationProb": 99,
+      "weatherCode": "53"
+    },
+    {
+      "time": "2026-12-16T10:00",
+      "precipitationProb": 98,
+      "weatherCode": "55"
+    },
+    {
+      "time": "2026-12-16T11:00",
+      "precipitationProb": 96,
+      "weatherCode": "55"
+    },
+    {
+      "time": "2026-12-16T12:00",
+      "precipitationProb": 94,
+      "weatherCode": "51"
+    },
+    {
+      "time": "2026-12-16T13:00",
+      "precipitationProb": 91,
+      "weatherCode": "51"
+    },
+    {
+      "time": "2026-12-16T14:00",
+      "precipitationProb": 88,
+      "weatherCode": "51"
+    },
+    {
+      "time": "2026-12-16T15:00",
+      "precipitationProb": 83,
+      "weatherCode": "51"
+    },
+    {
+      "time": "2026-12-16T16:00",
+      "precipitationProb": 78,
+      "weatherCode": "53"
+    },
+    {
+      "time": "2026-12-16T17:00",
+      "precipitationProb": 71,
+      "weatherCode": "55"
+    },
+    {
+      "time": "2026-12-16T18:00",
+      "precipitationProb": 62,
+      "weatherCode": "51"
+    },
+    {
+      "time": "2026-12-16T19:00",
+      "precipitationProb": 52,
+      "weatherCode": "51"
+    },
+    {
+      "time": "2026-12-16T20:00",
+      "precipitationProb": 41,
+      "weatherCode": "51"
+    },
+    {
+      "time": "2026-12-16T21:00",
+      "precipitationProb": 30,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-16T22:00",
+      "precipitationProb": 18,
+      "weatherCode": "3"
+    },
+    {
+      "time": "2026-12-16T23:00",
+      "precipitationProb": 10,
+      "weatherCode": "3"
+    }
+  ],
+  "aqi": {
+    "aqi": 30,
+    "category": "优",
+    "primary": "NA"
+  },
+  "indices": null,
+  "alerts": [
+    {
+      "id": "10124010320261214091000627841828",
+      "type": "大风",
+      "level": "Minor",
+      "title": "南昌县气象台2026年12月14日09时10分发布大风蓝色预警信号。",
+      "text": "南昌县气象台2026年12月14日09时10分发布大风蓝色预警信号：预计未来24小时内，受冷空气影响，我县部分地区江湖水面和平原河谷阵风可达6-7级，请注意防范。"
+    }
+  ],
+  "fetchedAt": "2026-12-14T10:13:30.949Z"
+}

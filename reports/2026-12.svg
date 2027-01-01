@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" viewBox="0 0 720 260" font-family="sans-serif">
+<rect width="100%" height="100%" fill="#f7f9fc"/>
+<text x="50" y="20" font-size="14" font-weight="bold" fill="#333">月度温度走势（每日最高/最低温）</text>
+<line x1="50" y1="230" x2="670" y2="230" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="234" font-size="10" fill="#999" text-anchor="end">-2°</text>
+<line x1="50" y1="223.75" x2="670" y2="223.75" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="227.75" font-size="10" fill="#999" text-anchor="end">-1°</text>
+<line x1="50" y1="217.5" x2="670" y2="217.5" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="221.5" font-size="10" fill="#999" text-anchor="end">0°</text>
+<line x1="50" y1="211.25" x2="670" y2="211.25" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="215.25" font-size="10" fill="#999" text-anchor="end">1°</text>
+<line x1="50" y1="205" x2="670" y2="205" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="209" font-size="10" fill="#999" text-anchor="end">2°</text>
+<line x1="50" y1="198.75" x2="670" y2="198.75" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="202.75" font-size="10" fill="#999" text-anchor="end">3°</text>
+<line x1="50" y1="192.5" x2="670" y2="192.5" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="196.5" font-size="10" fill="#999" text-anchor="end">4°</text>
+<line x1="50" y1="186.25" x2="670" y2="186.25" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="190.25" font-size="10" fill="#999" text-anchor="end">5°</text>
+<line x1="50" y1="180" x2="670" y2="180" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="184" font-size="10" fill="#999" text-anchor="end">6°</text>
+<line x1="50" y1="173.75" x2="670" y2="173.75" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="177.75" font-size="10" fill="#999" text-anchor="end">7°</text>
+<line x1="50" y1="167.5" x2="670" y2="167.5" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="171.5" font-size="10" fill="#999" text-anchor="end">8°</text>
+<line x1="50" y1="161.25" x2="670" y2="161.25" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="165.25" font-size="10" fill="#999" text-anchor="end">9°</text>
+<line x1="50" y1="155" x2="670" y2="155" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="159" font-size="10" fill="#999" text-anchor="end">10°</text>
+<line x1="50" y1="148.75" x2="670" y2="148.75" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="152.75" font-size="10" fill="#999" text-anchor="end">11°</text>
+<line x1="50" y1="142.5" x2="670" y2="142.5" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="146.5" font-size="10" fill="#999" text-anchor="end">12°</text>
+<line x1="50" y1="136.25" x2="670" y2="136.25" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="140.25" font-size="10" fill="#999" text-anchor="end">13°</text>
+<line x1="50" y1="130" x2="670" y2="130" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="134" font-size="10" fill="#999" text-anchor="end">14°</text>
+<line x1="50" y1="123.75" x2="670" y2="123.75" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="127.75" font-size="10" fill="#999" text-anchor="end">15°</text>
+<line x1="50" y1="117.5" x2="670" y2="117.5" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="121.5" font-size="10" fill="#999" text-anchor="end">16°</text>
+<line x1="50" y1="111.25" x2="670" y2="111.25" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="115.25" font-size="10" fill="#999" text-anchor="end">17°</text>
+<line x1="50" y1="105" x2="670" y2="105" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="109" font-size="10" fill="#999" text-anchor="end">18°</text>
+<line x1="50" y1="98.75" x2="670" y2="98.75" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="102.75" font-size="10" fill="#999" text-anchor="end">19°</text>
+<line x1="50" y1="92.5" x2="670" y2="92.5" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="96.5" font-size="10" fill="#999" text-anchor="end">20°</text>
+<line x1="50" y1="86.25" x2="670" y2="86.25" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="90.25" font-size="10" fill="#999" text-anchor="end">21°</text>
+<line x1="50" y1="80" x2="670" y2="80" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="84" font-size="10" fill="#999" text-anchor="end">22°</text>
+<line x1="50" y1="73.75" x2="670" y2="73.75" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="77.75" font-size="10" fill="#999" text-anchor="end">23°</text>
+<line x1="50" y1="67.5" x2="670" y2="67.5" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="71.5" font-size="10" fill="#999" text-anchor="end">24°</text>
+<line x1="50" y1="61.25" x2="670" y2="61.25" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="65.25" font-size="10" fill="#999" text-anchor="end">25°</text>
+<line x1="50" y1="55" x2="670" y2="55" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="59" font-size="10" fill="#999" text-anchor="end">26°</text>
+<line x1="50" y1="48.75" x2="670" y2="48.75" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="52.75" font-size="10" fill="#999" text-anchor="end">27°</text>
+<line x1="50" y1="42.5" x2="670" y2="42.5" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="46.5" font-size="10" fill="#999" text-anchor="end">28°</text>
+<line x1="50" y1="36.25" x2="670" y2="36.25" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="40.25" font-size="10" fill="#999" text-anchor="end">29°</text>
+<line x1="50" y1="30" x2="670" y2="30" stroke="#e5e8ee" stroke-width="1"/>
+<text x="42" y="34" font-size="10" fill="#999" text-anchor="end">30°</text>
+<polyline points="50,63.12500000000001 70.66666666666667,73.125 112,65 132.66666666666669,36.87500000000001 153.33333333333331,30.625000000000007 174,72.5 194.66666666666666,140 215.33333333333334,159.375 236,161.25 256.66666666666663,150 277.3333333333333,148.125 298,147.5 318.6666666666667,173.125 339.3333333333333,188.125 360,180.625 380.6666666666667,168.75 401.3333333333333,170.625 422,188.75 442.66666666666663,185.625 463.3333333333333,168.125 484,150.625 504.66666666666663,163.75 525.3333333333334,157.5 546,148.75 566.6666666666667,177.5 587.3333333333334,166.875 608,144.375 628.6666666666666,131.875 649.3333333333334,118.12500000000001 670,125" fill="none" stroke="#e74c3c" stroke-width="2"/>
+<polyline points="50,148.75 70.66666666666667,121.875 112,129.375 132.66666666666669,90.625 153.33333333333331,78.75 174,136.875 194.66666666666666,168.125 215.33333333333334,175 236,179.375 256.66666666666663,172.5 277.3333333333333,161.875 298,172.5 318.6666666666667,186.25 339.3333333333333,200.625 360,201.25 380.6666666666667,210 401.3333333333333,192.5 422,210.625 442.66666666666663,224.375 463.3333333333333,228.75 484,219.375 504.66666666666663,180.625 525.3333333333334,180 546,197.5 566.6666666666667,215 587.3333333333334,225 608,225 628.6666666666666,216.25 649.3333333333334,199.375 670,170.625" fill="none" stroke="#3498db" stroke-width="2"/>
+<circle cx="560" cy="236" r="4" fill="#e74c3c"/><text x="570" y="240" font-size="11" fill="#555">最高温</text>
+<circle cx="630" cy="236" r="4" fill="#3498db"/><text x="640" y="240" font-size="11" fill="#555">最低温</text>
+</svg>
